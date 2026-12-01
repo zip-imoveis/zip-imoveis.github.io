@@ -1,8 +1,12 @@
 {
  "name": "Mapa de Estúdios · ZIP Imóveis",
  "short_name": "Estúdios ZIP",
+ "id": "./",
  "start_url": "./",
+ "scope": "./",
  "display": "standalone",
+ "orientation": "portrait",
+ "description": "Mapa de estúdios em Fortaleza para corretores ZIP Imóveis",
  "background_color": "#141c38",
  "theme_color": "#141c38",
  "icons": [
