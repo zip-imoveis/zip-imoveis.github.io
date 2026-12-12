@@ -1,12 +1,12 @@
 {
- "name": "Mapa de Estúdios · Imóvel Collection",
- "short_name": "Imóvel Collection",
+ "name": "Imóvel Collection Maps",
+ "short_name": "Collection Maps",
  "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "description": "Mapa de estúdios em Fortaleza para corretores ZIP Imóveis",
+ "description": "O mapa dos imóveis de Fortaleza · Imóvel Collection",
  "background_color": "#141c38",
  "theme_color": "#141c38",
  "icons": [
